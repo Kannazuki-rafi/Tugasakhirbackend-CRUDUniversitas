@@ -1,4 +1,4 @@
-# Tugasakhirbackend-CRUDUniversitas
+# Tugasakhirbackend-CRUDProduct
 Tugas Akhir Learning Labs Backend
 
 Identitas Peserta
@@ -11,10 +11,10 @@ Identitas Peserta
 
 Deskripsi Proyek
 Tuliskan penjelasan singkat tentang proyek yang kamu buat.  
-> Aplikasi ini merupakan sistem pencatatan data mahasiswa yang dapat digunakan untuk menambah, menampilkan, mengubah, dan menghapus data mahasiswa.
+> Aplikasi ini merupakan sistem pencatatan data produk yang dapat digunakan untuk menambah, menampilkan, mengubah, dan menghapus data produk yang nantinya bisa membantu penjualan.
 
 ---
 
 Alasan Memilih Tema
 Tuliskan alasan kenapa kamu memilih tema tersebut.  
-> Saya memilih tema ini karena sistem pendataan ini sering digunakan di dunia pendidikan maupun pekerjaan dan relevan untuk latihan CRUD dengan database.
+> Saya memilih tema ini karena sistem pendataan ini sering digunakan di dunia perjual belian dan relevan untuk latihan CRUD dengan database.
